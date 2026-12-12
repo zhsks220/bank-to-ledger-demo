@@ -1,0 +1,9 @@
+pandas>=2.0
+openpyxl>=3.1
+fastapi>=0.110
+uvicorn>=0.29
+httpx>=0.27
+python-multipart>=0.0.9
+pytest>=8.0
+# 화면 자동 입력(BrowserEntry)을 쓸 때만
+# playwright>=1.44
